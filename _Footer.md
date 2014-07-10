@@ -5,4 +5,4 @@ Chi nhánh: Số 135 Phùng Hưng, P.Cửa Đông, Q.Hoàn Kiếm, TP. Hà Nội
 Điện thoại: 04.38-25-88-99 | 04.38-26-66-88</br>
 Fax: 04.37-62-14-71</br>
 Hotline: 0985.99.11.55</br>
-Website: http://thienducvinhhangvien.com/ hoặc http://congviennghiatrangthienduc.blogspot.com/
+Website: http://thienducvinhhangvien.com/ hoặc http://me.zing.vn/u/thienducvien
